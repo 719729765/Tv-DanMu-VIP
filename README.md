@@ -1,6 +1,7 @@
 **B2 VIP 横向弹幕插件**
 
-<img width="483" height="600" alt="image" src="https://github.com/user-attachments/assets/5533ae8b-7e1d-4260-9202-b7ac25c1c5ea" />
+<img width="1619" height="2258" alt="image" src="https://github.com/user-attachments/assets/c26f07e6-4be3-4bc4-a3b9-fd24b920b829" />
+
 <img width="1000" height="393" alt="image" src="https://github.com/user-attachments/assets/7437731a-d89d-48aa-a7a4-747afac6a3df" />
 
 # B2主题pages文件夹内的vips.php配合上面插件使用，效果绝佳（必须配到使用，否则主题报错）
