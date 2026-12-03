@@ -1,5 +1,9 @@
 **B2 VIP 横向弹幕插件**
 
+<img width="483" height="600" alt="image" src="https://github.com/user-attachments/assets/5533ae8b-7e1d-4260-9202-b7ac25c1c5ea" />
+<img width="1000" height="393" alt="image" src="https://github.com/user-attachments/assets/7437731a-d89d-48aa-a7a4-747afac6a3df" />
+
+
 为使用 B2 主题的网站 VIP 页面添加全屏横向滚动弹幕。插件读取站点最近订单记录，在页面上展示用户昵称、头像及订单动态；弹幕外观和播放节奏可在 WordPress 后台调整。
 
 ### 功能
